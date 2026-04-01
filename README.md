@@ -27,7 +27,7 @@ This workflow uses the Mendeley milling dataset. Raw data is not stored in this 
 - raw data dir:
   `dataset/Multivariate time series data of milling processes with varying tool wear and machine tools`
 - dataset download link:
-  `<ADD_MMP_DATASET_DOWNLOAD_LINK_HERE>`
+  `https://data.mendeley.com/datasets/zpxs87bjt8/3`
 - note:
   keep the extracted raw dataset under the path above before running `scripts/preprocess_mmp.py`
 
