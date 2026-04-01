@@ -1,0 +1,7 @@
+numpy
+matplotlib
+torch
+wandb
+scikit-learn
+scipy
+h5py
